@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Dashboard" },
+    { "path": "/login", "title": "Entrar" },
+    { "path": "/pdv", "title": "PDV / Vendas" },
+    { "path": "/caixa", "title": "Caixa" },
+    { "path": "/estoque", "title": "Estoque & Entradas" },
+    { "path": "/maquinas", "title": "Máquinas Arcade" },
+    { "path": "/financeiro", "title": "Financeiro" },
+    { "path": "/colaboradores", "title": "Colaboradores" }
+  ]
+}

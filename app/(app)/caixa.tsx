@@ -1,0 +1,2 @@
+import { ModuloPlaceholder } from "@/src/components/ModuloPlaceholder";
+export default function CaixaScreen() { return <ModuloPlaceholder modulo="caixa" titulo="Caixa" descricao="Controle o ciclo de abertura, movimentações, sangrias e fechamento com conferência." icon="cash-outline" proximasEntregas={["Abertura de caixa por operador", "Suprimento e sangria com justificativa", "Fechamento com diferença e autorização"]} accent="#4ADE80" />; }

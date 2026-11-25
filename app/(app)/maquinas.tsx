@@ -1,0 +1,2 @@
+import { ModuloPlaceholder } from "@/src/components/ModuloPlaceholder";
+export default function MaquinasScreen() { return <ModuloPlaceholder modulo="maquinas" titulo="Máquinas Arcade" descricao="Visualize o parque de máquinas e registre o fluxo de manutenção." icon="game-controller-outline" proximasEntregas={["Lista por status: ativa, manutenção e inativa", "Histórico de peças consumidas", "Saída de manutenção com justificativa obrigatória"]} accent="#C084FC" />; }

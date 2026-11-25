@@ -1,0 +1,2 @@
+import { ModuloPlaceholder } from "@/src/components/ModuloPlaceholder";
+export default function FinanceiroScreen() { return <ModuloPlaceholder modulo="financeiro" titulo="Financeiro" descricao="Organize contas a pagar e receber, vencimentos e indicadores essenciais." icon="trending-up-outline" proximasEntregas={["Contas a pagar por fornecedor e categoria", "Contas a receber e status de pagamento", "Relatórios operacionais para gestão"]} accent="#FBBF24" />; }

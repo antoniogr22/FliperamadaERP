@@ -1,0 +1,2 @@
+import { ModuloPlaceholder } from "@/src/components/ModuloPlaceholder";
+export default function PdvScreen() { return <ModuloPlaceholder modulo="pdv" titulo="PDV / Vendas" descricao="Atenda rapidamente, consulte produtos e conclua vendas com formas de pagamento combinadas." icon="cart-outline" proximasEntregas={["Carrinho de itens e busca rápida", "Pagamento em dinheiro, PIX, débito e crédito", "Estorno com alçada de Gerente ou Administrador"]} />; }

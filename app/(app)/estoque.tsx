@@ -1,0 +1,2 @@
+import { ModuloPlaceholder } from "@/src/components/ModuloPlaceholder";
+export default function EstoqueScreen() { return <ModuloPlaceholder modulo="estoque" titulo="Estoque & Entradas" descricao="Acompanhe saldo, níveis mínimos, compras e saídas para manutenção." icon="cube-outline" proximasEntregas={["Entrada de compra vinculada a fornecedor", "Saída de peças para uma máquina", "Alertas de estoque abaixo do mínimo"]} accent="#60A5FA" />; }
